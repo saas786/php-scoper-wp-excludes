@@ -41,6 +41,7 @@ derivative works of code that is itself GPL-2.0-or-later:
 | The Events Calendar, Event Tickets | GPL-2.0-or-later |
 | Gravity Forms | GPL-2.0-or-later |
 | CMB2 | GPL-2.0-or-later |
+| WP-CLI | MIT |
 | Message Board | GPL-2.0-or-later |
 | Knowledgebase | GPL-2.0-or-later |
 

@@ -1,0 +1,4 @@
+[
+    "WP_CLI\\Bootstrap\\BootstrapStep",
+    "WP_CLI\\Context"
+]

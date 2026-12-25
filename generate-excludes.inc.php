@@ -22,5 +22,9 @@ return [
         // https://github.com/snicco/php-scoper-woocommerce-excludes/blob/6.0.0/generate-excludes.inc.php#L13
         __DIR__ . '/source/vendor/php-stubs/woocommerce-stubs/woocommerce-packages-stubs.php',
         __DIR__ . '/source/vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php',
+        // WP-CLI's core only. Its commands, i18n and tools stubs also declare
+        // libraries such as Gettext, and excluding those breaks a project that
+        // bundles its own copy.
+        __DIR__ . '/source/vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php',
     ],
 ];

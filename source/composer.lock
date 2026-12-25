@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "53ae87c7a570b3ea710da294f0258c97",
+    "content-hash": "bdd96cc343f90fc2a71fa064d7e5aa77",
     "packages": [
         {
             "name": "composer/installers",
@@ -781,9 +781,9 @@
     ],
     "minimum-stability": "dev",
     "stability-flags": {
-        "php-stubs/wordpress-globals": 20,
+        "hbp/knowledgebase": 20,
         "justintadlock/message-board": 20,
-        "hbp/knowledgebase": 20
+        "php-stubs/wordpress-globals": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
@@ -795,9 +795,9 @@
         "ext-mbstring": "*",
         "ext-openssl": "*"
     },
-    "platform-dev": [],
+    "platform-dev": {},
     "platform-overrides": {
         "php": "8.2"
     },
-    "plugin-api-version": "2.3.0"
+    "plugin-api-version": "2.9.0"
 }
