@@ -12,8 +12,6 @@ return [
     Option::FILES => [
         __DIR__ . '/stubs/the-events-calendar-stubs.php',
         __DIR__ . '/stubs/event-tickets-stubs.php',
-        __DIR__ . '/stubs/message-board-stubs.php',
-        __DIR__ . '/stubs/knowledgebase-stubs.php',
         __DIR__ . '/source/vendor/php-stubs/gravity-forms-stubs/gravity-forms-stubs.php',
         __DIR__ . '/source/vendor/lipemat/phpstan-wordpress/stubs/cmb2/cmb2-2.11.php',
         // https://github.com/snicco/php-scoper-wordpress-excludes/blob/6.8.1/generate-excludes.inc.php#L13

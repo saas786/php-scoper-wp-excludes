@@ -14,22 +14,12 @@
         "php-stubs/wp-cli-stubs": "2.12.0",
         "wpackagist-plugin/event-tickets": "5.28.3",
         "wpackagist-plugin/the-events-calendar": "6.16.3",
-        "justintadlock/message-board": "dev-dev",
-        "hbp/knowledgebase": "dev-master",
         "lipemat/phpstan-wordpress": "^4.4.2"
     },
     "repositories": [
         {
             "type": "vcs",
             "url": "https://github.com/php-stubs/wordpress-stubs"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/saas786/message-board"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/saas786/saas-knowledgebase"
         },
         {
             "type": "composer",
